@@ -1,0 +1,19 @@
+config:
+  aws:region: us-east-1
+  vpc-lab-2:vpcName: DrupalCMS-vpc
+  vpc-lab-2:vpcCidr: 172.16.0.0/16
+  vpc-lab-2:publicCidrs: 
+    - 172.16.1.0/24
+    - 172.16.4.0/24
+  vpc-lab-2:appPrivateCidrs:
+    - 172.16.2.0/24
+    - 172.16.5.0/24
+  vpc-lab-2:dbPrivateCidrs:   
+    - 172.16.3.0/24
+    - 172.16.6.0/24
+  vpc-lab-2:availabilityZones:
+    - us-east-1a
+    - us-east-1b
+  vpc-lab-2:amiId: ami-0fc5d935ebf8bc3bc
+  vpc-lab-2:instanceType: t2.micro
+  vpc-lab-2:sshKeyName: si3006
